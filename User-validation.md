@@ -119,7 +119,7 @@ Cons:
 
 Sending the join request gives the bot ability to message user without the `/start` command. Information available the same as in Proposal #2.
 
-Group is private -> Users sends the join request -> Bot gets the ChatJoinRequestUpdate -> Bot initiates the dialog -> Bot perform the check on a nickname/firstname/lastname (see negative case #1) -> If it's OK send the same message with terms of use & interactive button (see negative case #2) -> If user clicks the button accept invite to the group.
+Group is private -> Users sends the join request -> Bot gets the ChatJoinRequestUpdate -> Bot initiates the dialog -> Bot perform the check on a nickname/firstname/lastname (see negative case #1) -> If it's OK send the same message with terms of use & interactive button (see negative case #2) -> If user clicks the button bot accepts invite to the group.
 
 Negative cases:
 
