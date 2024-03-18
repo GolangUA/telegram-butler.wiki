@@ -115,9 +115,9 @@ Cons:
 - Bot validation (dummy questions etc) will be visible to other users
 - We need to define a timeout for bot validation. I.E: if user hadn't respond during 15 min after bot accepted his request he'll be kicked. Of course, this type of timeout will have a lot of false positives.
 
-## Proposal #3 (Final, Combination of previous)
+## Proposal #3 (Final, Combination of the previous ones)
 
-Sending the join request gives the bot ability to message user without the `/start` command. Information available the same as in Proposal #2.
+Sending the join request to the group gives the bot ability to send a message to the user without `/start` command. Information available the same as in Proposal #2.
 
 Group is private -> Users sends the join request -> Bot gets the ChatJoinRequestUpdate -> Bot initiates the dialog -> Bot perform the check on a nickname/firstname/lastname (see negative case #1) -> If it's OK send the same message with terms of use & interactive button (see negative case #2) -> If user clicks the button bot accepts invite to the group.
 
